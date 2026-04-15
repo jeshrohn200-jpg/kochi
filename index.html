@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Voice Chatbot</h1>
+    <div id="chatbox">
+        <div class="message bot-msg">Hello! Try asking me "how are you?".</div>
+    </div>
+    <div class="input-area">
+        <input type="text" id="userInput" placeholder="Type a message..." onkeypress="handleKeyPress(event)">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+    <!-- The audio element mapped to the local file for Live Server compatibility -->
+    <audio id="botAudio" src="how can i assist you.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
